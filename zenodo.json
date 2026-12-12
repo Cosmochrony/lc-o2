@@ -5,5 +5,5 @@
   "publication_type": "workingpaper",
   "zenodo_id": 20316528,
   "doi": "10.5281/zenodo.20316528",
-  "notes": "Version 1.5 aligns LCII with TempProj 1.5: fibre by fibre, the local Born-Infeld sphere and the filling law fix the values of the fibrewise map at the attained values, the local temporal splitting identifying them as temporal without being used for the uniqueness; the factor sqrt(f(2-f)) is a normalised capacity factor fixed by the Born-Infeld sphere, not a Lorentzian structure. Theorem numbers are unchanged."
+  "notes": "Version 1.6. The arbitration between gravitational and kinematic time dilation is stated as an interpretation of the supplied local sphere and the occupancy-lapse postulate; no mechanism allocating capacity to matter is derived. The local normalisation is exact: with epsilon = 1 - R^2 the budget reads epsilon + (R beta)^2 + (F^tau)^2 = 1, additive in the occupancy and in the absolute mobility R beta, not in the normalised mobility beta, so the two dilation factors are factors of one local relation and the product form does not establish independent costs. Theorem numbers are unchanged."
 }
